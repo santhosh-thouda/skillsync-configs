@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://prod-db.example.com:5432/auth_db_prod
+    username: ${PROD_DB_USER}
+    password: ${PROD_DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery.example.com/eureka
